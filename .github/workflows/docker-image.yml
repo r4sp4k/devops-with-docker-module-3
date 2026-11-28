@@ -23,6 +23,6 @@ jobs:
     - name: Build and push
       uses: docker/build-push-action@v7
       with:
-        context: ./express-app
+        context: ./3_01/express-app
         push: true
         tags: raspak/node-app:latest
